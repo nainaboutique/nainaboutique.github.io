@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title id="page-title">Product | Naina Boutique</title>
+<meta name="description" id="page-desc" content="View product details at Naina Boutique, Calicut.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0B0B'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%23C6A15B' stroke-width='1.5'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='600' text-anchor='middle' font-family='serif' fill='%23C6A15B'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("nav-js")</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"></div>
+<div id="stitch" aria-hidden="true"></div>
+<div class="ann" role="complementary"><span>✦ Ladies' &amp; Kids' Readymades ✦ Kacheri, Calicut ✦ Call to confirm today’s opening and closing times ✦ WhatsApp: 9895763373 ✦ Rated 5.0 on Google ✦ Ladies' &amp; Kids' Readymades ✦ Kacheri, Calicut ✦ Call to confirm today’s opening and closing times ✦ WhatsApp: 9895763373 ✦ Rated 5.0 on Google</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="brand-logo" src="images/naina-boutique-logo.png" alt="Naina Boutique"></a>
+    <div class="nav-right">
+      <ul id="menu" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="tt" class="nav-icon" type="button" aria-label="Switch theme"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9A9 9 0 0 0 12 3zm0 16a7 7 0 1 1 7-7 7 7 0 0 1-7 7z"/></svg>Theme</button>
+      <button class="mb nav-icon" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open navigation"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="product-content" style="min-height:70vh">
+    <!-- Loading -->
+    <section>
+      <div class="wrap">
+        <div class="product-detail" id="product-loading">
+          <div>
+            <div class="skel skel-card" style="aspect-ratio:4/5"></div>
+            <div style="display:flex;gap:.6rem;margin-top:.8rem">
+              <div class="skel" style="width:72px;height:90px;border-radius:4px"></div>
+              <div class="skel" style="width:72px;height:90px;border-radius:4px"></div>
+            </div>
+          </div>
+          <div>
+            <div class="skel skel-line" style="height:2rem;width:70%;margin-bottom:1rem"></div>
+            <div class="skel skel-line w80"></div>
+            <div class="skel skel-line w60" style="margin-top:.5rem"></div>
+            <div class="skel skel-line w80" style="margin-top:.5rem"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div class="fg-brand">
+        <a class="brand" href="index.html"><img class="brand-logo" src="images/naina-boutique-logo.png" alt="Naina Boutique"></a>
+        <p>Ladies' &amp; kids' readymades<br>Kacheri, Calicut<br>Kerala 673317</p>
+      </div>
+      <div><p class="h">Pages</p><a href="index.html">Home</a><a href="about.html">About</a><a href="collections.html">Collections</a><a href="shop.html">Shop</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><p class="h">Visit</p><a href="tel:+919895763373">9895763373</a><a href="https://wa.me/919895763373" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div><p class="h">Legal</p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+    </div>
+    <div class="fg-bottom"><span>© 2026 Naina Boutique.</span></div>
+  </div>
+</footer>
+<button id="btt" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14l5-5 5 5z"/></svg></button>
+
+<script type="module">
+import { getProductBySlug, getRelatedProducts, renderProductCard } from './js/products.js';
+
+const params = new URLSearchParams(location.search);
+const slug = params.get('slug');
+const content = document.getElementById('product-content');
+
+async function loadProduct() {
+  if (!slug) {
+    renderError('No product specified.');
+    return;
+  }
+
+  const p = await getProductBySlug(slug);
+  if (!p) {
+    renderError('Product not found. It may have been removed.');
+    return;
+  }
+
+  // Update page meta
+  document.getElementById('page-title').textContent = `${p.name} | Naina Boutique`;
+  document.getElementById('page-desc').content = p.description || `${p.name} at Naina Boutique, Calicut.`;
+
+  // Build WhatsApp link
+  const pageUrl = location.href;
+  const wa = encodeURIComponent(`Hi, I'd like to enquire about "${p.name}"\n${pageUrl}`);
+
+  const gallery = p.gallery_images?.length
+    ? [p.image_url, ...p.gallery_images]
+    : [p.image_url];
+
+  const price = p.price
+    ? `<div class="price-sale">
+        <span class="price" style="font-size:1.6rem">₹${Number(p.price).toLocaleString('en-IN')}</span>
+        ${p.sale_price ? `<span class="price-orig">₹${Number(p.sale_price).toLocaleString('en-IN')}</span>` : ''}
+       </div>`
+    : '<p style="opacity:.6;font-style:italic">Price on enquiry</p>';
+
+  const avail = p.availability === 'in_stock'
+    ? '<span class="avail in">In stock</span>'
+    : p.availability === 'low_stock'
+    ? '<span class="avail low">Limited stock</span>'
+    : '<span class="avail out">Out of stock</span>';
+
+  const thumbs = gallery.length > 1
+    ? gallery.map((img, i) => `
+        <div class="product-thumb${i === 0 ? ' active' : ''}" data-src="${img}" tabindex="0" role="button" aria-label="View image ${i+1}">
+          <img src="${img}" alt="${p.name} — image ${i+1}" loading="lazy" width="72" height="90">
+        </div>`).join('')
+    : '';
+
+  content.innerHTML = `
+    <section>
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>›</span>
+          <a href="shop.html">Shop</a><span>›</span>
+          <span aria-current="page">${p.name}</span>
+        </nav>
+        <div class="product-detail">
+          <div>
+            <div class="product-gallery-main rv">
+              <img id="main-img" src="${p.image_url}" alt="${p.name}" width="600" height="750">
+            </div>
+            ${thumbs ? `<div class="product-thumbs" role="group" aria-label="Product images">${thumbs}</div>` : ''}
+          </div>
+          <div class="product-info rv">
+            <span class="tag">${p.category?.name || ''}</span>
+            <h1>${p.name}</h1>
+            ${price}
+            ${avail}
+            <hr>
+            <p class="product-desc">${p.description || 'No description available.'}</p>
+            ${p.sku ? `<dl class="product-meta"><dt>SKU</dt><dd>${p.sku}</dd></dl>` : ''}
+            <hr>
+            <div class="row" style="gap:.8rem;flex-direction:column;align-items:stretch">
+              <a class="btn wa" href="https://wa.me/919895763373?text=${wa}" target="_blank" rel="noopener" style="justify-content:center">
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.998 2C6.477 2 2 6.477 2 12c0 1.775.463 3.44 1.272 4.883L2 22l5.286-1.233A9.953 9.953 0 0 0 11.998 22c5.523 0 10-4.477 10-10s-4.477-10-10-10zm0 18.182a8.168 8.168 0 0 1-4.168-1.145l-.298-.178-3.138.733.779-3.057-.196-.312a8.153 8.153 0 0 1-1.231-4.223C3.746 7.197 7.436 3.818 11.998 3.818c4.564 0 8.254 3.379 8.254 8.182 0 4.805-3.69 8.182-8.254 8.182z"/></svg>
+                Enquire on WhatsApp
+              </a>
+              <a class="btn" href="tel:+919895763373" style="justify-content:center">Call 9895763373</a>
+            </div>
+            <p style="font-size:.88rem;opacity:.6;margin-top:.5rem;text-align:center">Please call to confirm today’s opening and closing times · Kacheri, Calicut</p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+
+  // Thumbnail click
+  content.querySelectorAll('.product-thumb').forEach(thumb => {
+    const activate = () => {
+      content.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active'));
+      thumb.classList.add('active');
+      document.getElementById('main-img').src = thumb.dataset.src;
+    };
+    thumb.addEventListener('click', activate);
+    thumb.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') activate(); });
+  });
+
+  // Trigger reveals
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -6% 0px' });
+    content.querySelectorAll('.rv').forEach(el => io.observe(el));
+  } else {
+    content.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+  }
+
+  // Related products
+  const related = await getRelatedProducts(p.category_id, p.id, 4);
+  if (related.length) {
+    const sec = document.createElement('section');
+    sec.style.paddingTop = '0';
+    sec.innerHTML = `<div class="wrap">
+      <div class="hd"><h2>You might also like</h2><a class="lnk" href="shop.html">See all</a></div>
+      <div class="related-grid">${related.map(renderProductCard).join('')}</div>
+    </div>`;
+    content.appendChild(sec);
+  }
+
+  // Structured data
+  const ld = document.createElement('script');
+  ld.type = 'application/ld+json';
+  ld.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": p.name,
+    "description": p.description,
+    "image": p.image_url,
+    "brand": { "@type": "Brand", "name": "Naina Boutique" },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "INR",
+      "price": p.price || "0",
+      "availability": p.availability === 'in_stock'
+        ? "https://schema.org/InStock"
+        : "https://schema.org/OutOfStock",
+      "seller": { "@type": "Organization", "name": "Naina Boutique" }
+    }
+  });
+  document.head.appendChild(ld);
+}
+
+function renderError(msg) {
+  content.innerHTML = `
+    <div class="not-found" style="text-align:center;padding:5rem 1rem">
+      <p style="font:500 2rem/1 var(--serif);margin-bottom:1rem">Product not found</p>
+      <p style="opacity:.7;margin-bottom:1.5rem">${msg}</p>
+      <a class="btn pri" href="shop.html">Back to shop</a>
+    </div>`;
+}
+
+loadProduct().catch(() => renderError('Something went wrong. Please try again.'));
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

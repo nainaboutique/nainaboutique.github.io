@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Store &amp; Database Settings | Naina Boutique Admin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0B0B'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%23C6A15B' stroke-width='1.5'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='600' text-anchor='middle' font-family='serif' fill='%23C6A15B'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="admin-sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo">N</div>
+      <div class="sidebar-title">Naina Boutique</div>
+      <span class="sidebar-badge">Admin</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <span class="sidebar-label">Catalogue</span>
+      <a class="nav-link" href="index.html">
+        <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+        Overview
+      </a>
+      <a class="nav-link" href="products.html">
+        <svg viewBox="0 0 24 24"><path d="M12 2l-5.5 9h11L12 2zm0 3.84L13.93 9h-3.87L12 5.84zM17.5 13c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5zm0 7c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM3 21.5h8v-8H3v8zm2-6h4v4H5v-4z"/></svg>
+        All Products
+      </a>
+      <a class="nav-link" href="add-product.html">
+        <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+        Add Product
+      </a>
+      <a class="nav-link" href="categories.html">
+        <svg viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+        Categories
+      </a>
+
+      <span class="sidebar-label" style="margin-top:1rem">System</span>
+      <a class="nav-link active" href="settings.html">
+        <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+        Store Settings
+      </a>
+      <a class="nav-link" href="../index.html" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+        Public Store ↗
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-chip">
+        <div class="user-info">
+          <span class="user-email" id="user-email-display">Loading…</span>
+          <span class="user-role" id="user-role-display">Administrator</span>
+        </div>
+        <button id="logout-btn" class="btn-logout" type="button" title="Sign out" aria-label="Sign out">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="top-bar">
+      <div class="page-title-area">
+        <button class="mobile-toggle" id="mobile-toggle-btn" type="button" aria-label="Open sidebar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+        <h1 class="page-title">Store &amp; Database Configuration</h1>
+      </div>
+    </header>
+
+    <main class="content-body" style="max-width:960px">
+      <!-- Database Connection Status Card -->
+      <div class="form-card" style="margin-bottom:2rem">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem">
+          <div>
+            <h3 style="font-size:1.4rem;color:var(--admin-white)">Supabase Cloud Database</h3>
+            <p style="font-size:0.85rem;color:var(--admin-muted);margin-top:0.2rem">Connects your boutique catalogue, image storage, and admin authentication</p>
+          </div>
+          <span id="conn-badge" class="badge outstock">Checking…</span>
+        </div>
+
+        <form id="settings-db-form">
+          <div class="form-grid full">
+            <div class="form-group">
+              <label class="form-label" for="setting-url">Supabase Project URL</label>
+              <input class="form-input" id="setting-url" type="url" placeholder="https://your-project-id.supabase.co">
+              <span class="form-desc">Found in Supabase Dashboard → Settings → API → Project URL</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="setting-anon">Supabase Anon Public API Key</label>
+              <input class="form-input" id="setting-anon" type="text" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...">
+              <span class="form-desc">Found in Supabase Dashboard → Settings → API → anon public API key (Safe for client apps)</span>
+            </div>
+          </div>
+
+          <p class="form-desc" style="margin-top:1rem;line-height:1.6"><strong>GitHub Pages:</strong> Saving here stores credentials only in this browser. For customers on other devices to see live products, set the project URL and anon public key in <code>js/supabase-config.js</code> and redeploy. Never use a service-role key in website code.</p>
+
+          <div style="display:flex;gap:0.8rem;margin-top:1.8rem;flex-wrap:wrap">
+            <button class="btn-admin pri" id="save-config-btn" type="submit">
+              Save Database Credentials
+            </button>
+            <button class="btn-admin sec" id="test-conn-btn" type="button">
+              Test Connection
+            </button>
+            <button class="btn-admin danger sm" id="reset-demo-btn" type="button" style="margin-left:auto">
+              Reset to Demo Mode
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- SQL Migration Setup Card -->
+      <div class="form-card" style="margin-bottom:2rem">
+        <h3 style="font-size:1.4rem;color:var(--admin-white);margin-bottom:0.6rem">Database Schema Setup</h3>
+        <p style="font-size:0.9rem;color:var(--admin-muted);line-height:1.6">
+          To set up your tables, Row Level Security, and storage bucket, execute our ready-to-run SQL schema file:
+        </p>
+        <div style="background:#090909;border:1px solid var(--admin-line-dark);padding:1rem;border-radius:4px;margin:1rem 0;font-family:monospace;font-size:0.85rem;color:var(--admin-gold-soft)">
+          File location: /supabase/schema.sql
+        </div>
+        <p style="font-size:0.85rem;color:#C5BEB0">
+          <strong>Steps:</strong> Open your Supabase Project Dashboard → Go to <strong>SQL Editor</strong> → Click <strong>New Query</strong> → Paste the contents of <code>schema.sql</code> → Click <strong>Run</strong>.
+        </p>
+      </div>
+
+      <!-- Business Information Reference -->
+      <div class="form-card">
+        <h3 style="font-size:1.4rem;color:var(--admin-white);margin-bottom:1.2rem">Store Information (Verified Google Profile)</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <span class="form-label">Store Name</span>
+            <span style="color:var(--admin-white);font-weight:600">Naina Boutique</span>
+          </div>
+          <div class="form-group">
+            <span class="form-label">Specialization</span>
+            <span style="color:var(--admin-white)">Ladies' &amp; Kids' Readymades</span>
+          </div>
+          <div class="form-group">
+            <span class="form-label">Address</span>
+            <span style="color:var(--admin-white)">Kacheri, Calicut, Kerala 673317</span>
+          </div>
+          <div class="form-group">
+            <span class="form-label">Phone &amp; WhatsApp</span>
+            <span style="color:var(--admin-white)">9895763373</span>
+          </div>
+          <div class="form-group">
+            <span class="form-label">Opening Hours</span>
+            <span style="color:var(--admin-white)">Call to confirm opening and closing times</span>
+          </div>
+          <div class="form-group">
+            <span class="form-label">Google Rating</span>
+            <span style="color:var(--admin-gold);font-weight:600">5.0 ★ (3 Customer Reviews)</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script type="module">
+import { checkAuth, logout } from './js/auth.js';
+import { getConfig, saveConfig, isConfigured, testConnection } from '../js/supabase.js';
+import { showToast } from './js/admin.js';
+
+await checkAuth({ redirectToLogin: false });
+
+const urlInput = document.getElementById('setting-url');
+const anonInput = document.getElementById('setting-anon');
+const badge = document.getElementById('conn-badge');
+
+// Prefill current config
+const { url, anonKey } = getConfig();
+urlInput.value = url;
+anonInput.value = anonKey;
+
+updateStatusBadge();
+
+async function updateStatusBadge() {
+  if (!isConfigured()) {
+    badge.className = 'badge lowstock';
+    badge.textContent = 'Demo Mode (Offline)';
+    return;
+  }
+
+  badge.className = 'badge instock';
+  badge.textContent = 'Configured';
+}
+
+// Test Connection
+document.getElementById('test-conn-btn').onclick = async () => {
+  const btn = document.getElementById('test-conn-btn');
+  btn.disabled = true;
+  btn.textContent = 'Testing…';
+
+  const res = await testConnection();
+  if (res.ok) {
+    showToast('Success: Database connected and verified!');
+    badge.className = 'badge instock';
+    badge.textContent = 'Connected (Live)';
+  } else {
+    showToast(`Connection failed: ${res.error}`, 'error');
+    badge.className = 'badge outstock';
+    badge.textContent = 'Error';
+  }
+
+  btn.disabled = false;
+  btn.textContent = 'Test Connection';
+};
+
+// Save Configuration
+document.getElementById('settings-db-form').onsubmit = (e) => {
+  e.preventDefault();
+  const newUrl = urlInput.value.trim();
+  const newAnon = anonInput.value.trim();
+
+  saveConfig(newUrl, newAnon);
+  showToast('Supabase configuration saved in this browser.');
+  updateStatusBadge();
+};
+
+// Reset to Demo Mode
+document.getElementById('reset-demo-btn').onclick = () => {
+  if (confirm('Clear custom Supabase credentials and return to demo mode?')) {
+    saveConfig('', '');
+    urlInput.value = '';
+    anonInput.value = '';
+    updateStatusBadge();
+    showToast('Reset to demo mode.');
+  }
+};
+
+document.getElementById('mobile-toggle-btn').onclick = () => document.getElementById('admin-sidebar').classList.toggle('open');
+document.getElementById('logout-btn').onclick = logout;
+</script>
+</body>
+</html>

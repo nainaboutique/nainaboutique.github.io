@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collections | Naina Boutique</title>
+<meta name="description" content="Browse ladies’ and kids’ readymades at Naina Boutique, Calicut.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0B'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' font-family='Georgia' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("nav-js")</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"></div>
+<div id="stitch"></div>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">Naina Boutique</a>
+<button class="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="index.html">Home</a></li><li><a href="collections.html" aria-current="page">Collections</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><button id="tt" type="button" aria-label="Switch light or dark theme">Theme</button></li></ul>
+</div></header>
+<main>
+<div class="wrap pg"><h1><span class="ln"><span>Collections</span></span></h1><p>Ladies’ and kids’ readymades from our racks on Kacheri. Stock changes often, so message us to ask what is in right now.</p>
+<div class="chips" role="group" aria-label="Filter collections"><button class="chip" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="ladies" aria-pressed="false">Ladies</button><button class="chip" type="button" data-f="kids" aria-pressed="false">Kids</button></div>
+<div class="cards">
+<article class="pc rv" data-cat="ladies"><div class="pic"><img src="images/ladies-wear.jpg" alt="Rose &amp; emerald long dresses at Naina Boutique" loading="lazy"></div><span class="tag">Ladies</span><h3>Rose &amp; emerald long dresses</h3><p>Long ladies’ dresses in pink and green, with rich prints and finishes.</p><a class="lnk" href="https://wa.me/919895763373?text=Hi%2C%20I%E2%80%99d%20like%20to%20see%20the%20long%20dresses" target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
+<article class="pc rv" data-cat="kids"><div class="pic"><img src="images/kids-frock.jpg" alt="White top &amp; maroon set at Naina Boutique" loading="lazy"></div><span class="tag">Kids</span><h3>White top &amp; maroon set</h3><p>A kids’ set with a white top and a deep maroon skirt with straps.</p><a class="lnk" href="https://wa.me/919895763373?text=Hi%2C%20I%E2%80%99d%20like%20to%20ask%20about%20the%20kids%E2%80%99%20white%20and%20maroon%20set" target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
+<article class="pc rv" data-cat="ladies"><div class="pic"><img src="images/pink-dress.jpg" alt="Embroidered pink dress at Naina Boutique" loading="lazy"></div><span class="tag">Ladies</span><h3>Embroidered pink dress</h3><p>A rose-pink dress with an embroidered yoke.</p><a class="lnk" href="https://wa.me/919895763373?text=Hi%2C%20I%E2%80%99d%20like%20to%20ask%20about%20the%20pink%20embroidered%20dress" target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
+<article class="pc more rv" data-cat="all-only"><h3>More on the racks</h3><p>Stock changes often. Message us to ask what is in right now.</p><a class="btn pri sm" href="https://wa.me/919895763373" target="_blank" rel="noopener" style="align-self:flex-start">Ask on WhatsApp</a></article>
+</div></div>
+<section class="dark"><div class="wrap"><p class="wm">Naina Boutique</p><p class="sub">Ladies &amp; Kids Readymades</p><p>Kacheri, Calicut. Please call to confirm today’s opening and closing times. Come in, or call before you travel.</p><div class="row"><a class="btn pri" href="https://www.google.com/maps/search/?api=1&query=Naina+Boutique+Kacheri+Calicut+Kerala+673317" target="_blank" rel="noopener">Get directions</a><a class="btn" href="tel:+919895763373">Call 9895763373</a></div></div></section>
+</main>
+<footer><div class="wrap fg">
+<div><p class="brand">Naina Boutique</p><p>Ladies &amp; kids readymades<br>Kacheri, Calicut<br>Kerala 673317</p></div>
+<div><p class="h">Pages</p><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div><p class="h">Visit</p><a href="tel:+919895763373">9895763373</a><a href="https://wa.me/919895763373" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Naina+Boutique+Kacheri+Calicut+Kerala+673317" target="_blank" rel="noopener">Directions</a><p>Call to confirm today’s opening and closing times</p></div>
+</div></footer>
+<script>
+(function(){var b=document.querySelector(".mb"),m=document.getElementById("menu");if(!b||!m)return;
+function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
+b.addEventListener("click",function(e){e.stopPropagation();set(!m.classList.contains("open"))});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("click",function(e){if(!m.contains(e.target))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+})();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

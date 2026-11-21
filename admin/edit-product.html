@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edit Product | Naina Boutique Admin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0B0B'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%23C6A15B' stroke-width='1.5'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='600' text-anchor='middle' font-family='serif' fill='%23C6A15B'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="admin-sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo">N</div>
+      <div class="sidebar-title">Naina Boutique</div>
+      <span class="sidebar-badge">Admin</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <span class="sidebar-label">Catalogue</span>
+      <a class="nav-link" href="index.html">
+        <svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+        Overview
+      </a>
+      <a class="nav-link active" href="products.html">
+        <svg viewBox="0 0 24 24"><path d="M12 2l-5.5 9h11L12 2zm0 3.84L13.93 9h-3.87L12 5.84zM17.5 13c-2.49 0-4.5 2.01-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.01 4.5-4.5-2.01-4.5-4.5-4.5zm0 7c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM3 21.5h8v-8H3v8zm2-6h4v4H5v-4z"/></svg>
+        All Products
+      </a>
+      <a class="nav-link" href="add-product.html">
+        <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+        Add Product
+      </a>
+      <a class="nav-link" href="categories.html">
+        <svg viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+        Categories
+      </a>
+
+      <span class="sidebar-label" style="margin-top:1rem">System</span>
+      <a class="nav-link" href="settings.html">
+        <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+        Store Settings
+      </a>
+      <a class="nav-link" href="../shop.html" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+        Public Shop ↗
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-chip">
+        <div class="user-info">
+          <span class="user-email" id="user-email-display">Loading…</span>
+          <span class="user-role" id="user-role-display">Administrator</span>
+        </div>
+        <button id="logout-btn" class="btn-logout" type="button" title="Sign out" aria-label="Sign out">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="top-bar">
+      <div class="page-title-area">
+        <button class="mobile-toggle" id="mobile-toggle-btn" type="button" aria-label="Open sidebar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+        <h1 class="page-title">Edit Product Details</h1>
+      </div>
+      <div class="top-actions">
+        <a class="btn-admin sec" href="products.html">Cancel</a>
+      </div>
+    </header>
+
+    <main class="content-body">
+      <div class="form-card">
+        <form id="edit-product-form">
+          <div class="form-grid">
+            <!-- Name -->
+            <div class="form-group col-span-2">
+              <label class="form-label" for="edit-name">Product Name / Title <span class="req">*</span></label>
+              <input class="form-input" id="edit-name" type="text" required>
+            </div>
+
+            <!-- Slug -->
+            <div class="form-group col-span-2">
+              <label class="form-label" for="edit-slug">URL Slug <span class="req">*</span></label>
+              <input class="form-input" id="edit-slug" type="text" required>
+            </div>
+
+            <!-- Category -->
+            <div class="form-group">
+              <label class="form-label" for="edit-category">Category <span class="req">*</span></label>
+              <select class="form-select" id="edit-category" required></select>
+            </div>
+
+            <!-- Availability -->
+            <div class="form-group">
+              <label class="form-label" for="edit-avail">Availability Status <span class="req">*</span></label>
+              <select class="form-select" id="edit-avail" required>
+                <option value="in_stock">In Stock (Ready to Wear)</option>
+                <option value="low_stock">Limited Stock (Few pieces left)</option>
+                <option value="out_of_stock">Out of Stock</option>
+              </select>
+            </div>
+
+            <!-- Price & Sale Price -->
+            <div class="form-group">
+              <label class="form-label" for="edit-price">Price (₹ INR)</label>
+              <input class="form-input" id="edit-price" type="number" step="0.01" min="0">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="edit-sale-price">Original / Strikethrough Price (₹ INR)</label>
+              <input class="form-input" id="edit-sale-price" type="number" step="0.01" min="0">
+            </div>
+
+            <!-- SKU & Featured -->
+            <div class="form-group">
+              <label class="form-label" for="edit-sku">SKU / Item Code</label>
+              <input class="form-input" id="edit-sku" type="text">
+            </div>
+
+            <div class="form-group" style="justify-content:center">
+              <label style="display:flex;align-items:center;gap:0.75rem;cursor:pointer;margin-top:1.2rem">
+                <input type="checkbox" id="edit-featured" style="width:18px;height:18px;accent-color:var(--admin-gold)">
+                <span style="font-weight:600;color:var(--admin-white)">Mark as Featured on Homepage</span>
+              </label>
+            </div>
+
+            <!-- Current & New Main Image -->
+            <div class="form-group col-span-2">
+              <label class="form-label">Primary Photograph</label>
+              <div style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+                <div id="current-main-preview" class="img-preview-box" style="width:110px;height:140px">
+                  <img id="current-main-img" src="" alt="Current product image">
+                </div>
+                <div>
+                  <button class="btn-admin sec sm" type="button" id="trigger-replace-img">
+                    Replace Photograph
+                  </button>
+                  <input type="file" id="replace-file-input" accept="image/jpeg,image/png,image/webp" style="display:none">
+                  <div class="form-desc" style="margin-top:0.5rem">Upload a new JPG, PNG, or WebP to replace the current image.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Existing Gallery Images -->
+            <div class="form-group col-span-2">
+              <label class="form-label">Gallery Images</label>
+              <div id="edit-gallery-strip" class="image-preview-strip"></div>
+              <button class="btn-admin sec sm" type="button" id="add-more-gallery-btn" style="margin-top:0.8rem;align-self:flex-start">
+                + Add Additional Photos
+              </button>
+              <input type="file" id="more-gallery-input" accept="image/jpeg,image/png,image/webp" multiple style="display:none">
+            </div>
+
+            <!-- Description -->
+            <div class="form-group col-span-2">
+              <label class="form-label" for="edit-desc">Garment Description &amp; Details</label>
+              <textarea class="form-textarea" id="edit-desc" rows="4"></textarea>
+            </div>
+
+            <!-- SEO fields -->
+            <div class="form-group">
+              <label class="form-label" for="edit-seo-title">SEO Meta Title</label>
+              <input class="form-input" id="edit-seo-title" type="text">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="edit-seo-desc">SEO Meta Description</label>
+              <input class="form-input" id="edit-seo-desc" type="text">
+            </div>
+          </div>
+
+          <div style="margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--admin-line-dark);display:flex;justify-content:flex-end;gap:1rem">
+            <a class="btn-admin sec" href="products.html">Cancel</a>
+            <button class="btn-admin pri" id="save-edit-btn" type="submit">
+              Save Changes
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script type="module">
+import { checkAuth, logout } from './js/auth.js';
+import { populateCategoryDropdown, showToast } from './js/admin.js';
+import { uploadProductImage } from './js/storage.js';
+import { getClient, isConfigured } from '../js/supabase.js';
+
+await checkAuth();
+
+const params = new URLSearchParams(window.location.search);
+const productId = params.get('id');
+
+if (!productId) {
+  alert('No product ID specified.');
+  window.location.href = 'products.html';
+}
+
+let currentProduct = null;
+let currentMainUrl = '';
+let currentGallery = [];
+let newReplacementFile = null;
+let newGalleryFiles = [];
+
+// Populate categories and then load product
+const catSelect = document.getElementById('edit-category');
+await populateCategoryDropdown(catSelect);
+await loadProductData();
+
+async function loadProductData() {
+  if (!isConfigured()) {
+    // Demo fallback for local preview
+    currentProduct = {
+      id: productId,
+      name: 'Rose & Emerald Long Dresses',
+      slug: 'rose-emerald-long-dresses',
+      category_id: 'a0000000-0000-0000-0000-000000000001',
+      price: 2499,
+      sale_price: 2999,
+      availability: 'in_stock',
+      sku: 'NB-LAD-001',
+      is_featured: true,
+      image_url: '../images/ladies-wear.jpg',
+      gallery_images: ['../images/ladies-wear.jpg', '../images/pink-dress.jpg'],
+      description: 'Long ladies dresses in rose pink and emerald green with rich prints and carefully finished necklines.',
+      seo_title: 'Rose & Emerald Long Dresses | Naina Boutique',
+      seo_description: 'Shop elegant ladies readymade long dresses in Calicut.'
+    };
+    populateForm(currentProduct);
+    return;
+  }
+
+  try {
+    const sb = await getClient();
+    const { data, error } = await sb.from('products').select('*').eq('id', productId).single();
+    if (error || !data) throw new Error(error ? error.message : 'Product not found');
+    currentProduct = data;
+    populateForm(currentProduct);
+  } catch (err) {
+    showToast(`Error loading product: ${err.message}`, 'error');
+  }
+}
+
+function populateForm(p) {
+  document.getElementById('edit-name').value = p.name || '';
+  document.getElementById('edit-slug').value = p.slug || '';
+  catSelect.value = p.category_id || '';
+  document.getElementById('edit-avail').value = p.availability || 'in_stock';
+  document.getElementById('edit-price').value = p.price || '';
+  document.getElementById('edit-sale-price').value = p.sale_price || '';
+  document.getElementById('edit-sku').value = p.sku || '';
+  document.getElementById('edit-featured').checked = Boolean(p.is_featured);
+  document.getElementById('edit-desc').value = p.description || '';
+  document.getElementById('edit-seo-title').value = p.seo_title || '';
+  document.getElementById('edit-seo-desc').value = p.seo_description || '';
+
+  currentMainUrl = p.image_url;
+  document.getElementById('current-main-img').src = currentMainUrl;
+
+  currentGallery = Array.isArray(p.gallery_images) ? [...p.gallery_images] : [];
+  renderGalleryStrip();
+}
+
+function renderGalleryStrip() {
+  const strip = document.getElementById('edit-gallery-strip');
+  strip.innerHTML = '';
+  currentGallery.forEach((imgUrl, idx) => {
+    const box = document.createElement('div');
+    box.className = 'img-preview-box';
+    box.innerHTML = `<img src="${imgUrl}"><button class="img-preview-remove" type="button">✕</button>`;
+    box.querySelector('button').onclick = () => {
+      currentGallery.splice(idx, 1);
+      renderGalleryStrip();
+    };
+    strip.appendChild(box);
+  });
+}
+
+// Replace main photo trigger
+const replaceInput = document.getElementById('replace-file-input');
+document.getElementById('trigger-replace-img').onclick = () => replaceInput.click();
+replaceInput.onchange = () => {
+  if (replaceInput.files?.length) {
+    newReplacementFile = replaceInput.files[0];
+    document.getElementById('current-main-img').src = URL.createObjectURL(newReplacementFile);
+    showToast('New photograph selected for upload on save.');
+  }
+};
+
+// Add more gallery images
+const moreGalInput = document.getElementById('more-gallery-input');
+document.getElementById('add-more-gallery-btn').onclick = () => moreGalInput.click();
+moreGalInput.onchange = () => {
+  Array.from(moreGalInput.files || []).forEach(f => {
+    newGalleryFiles.push(f);
+    const box = document.createElement('div');
+    box.className = 'img-preview-box';
+    box.innerHTML = `<img src="${URL.createObjectURL(f)}"><button class="img-preview-remove" type="button">✕</button>`;
+    box.querySelector('button').onclick = () => {
+      newGalleryFiles = newGalleryFiles.filter(item => item !== f);
+      box.remove();
+    };
+    document.getElementById('edit-gallery-strip').appendChild(box);
+  });
+};
+
+// Submit form
+const form = document.getElementById('edit-product-form');
+const saveBtn = document.getElementById('save-edit-btn');
+
+form.onsubmit = async (e) => {
+  e.preventDefault();
+
+  if (!isConfigured()) {
+    showToast('Demo mode is active. Product edits are not saved; configure Supabase before editing products.', 'error');
+    return;
+  }
+
+  saveBtn.disabled = true;
+  saveBtn.textContent = 'Saving changes…';
+
+  try {
+    let finalMainUrl = currentMainUrl;
+    if (newReplacementFile) {
+      saveBtn.textContent = 'Uploading new main image…';
+      finalMainUrl = await uploadProductImage(newReplacementFile);
+    }
+
+    const finalGallery = [...currentGallery];
+    for (const gFile of newGalleryFiles) {
+      saveBtn.textContent = 'Uploading gallery images…';
+      const uploadedUrl = await uploadProductImage(gFile);
+      finalGallery.push(uploadedUrl);
+    }
+
+    const updates = {
+      name: document.getElementById('edit-name').value.trim(),
+      slug: document.getElementById('edit-slug').value.trim(),
+      category_id: catSelect.value || null,
+      availability: document.getElementById('edit-avail').value,
+      price: document.getElementById('edit-price').value ? parseFloat(document.getElementById('edit-price').value) : null,
+      sale_price: document.getElementById('edit-sale-price').value ? parseFloat(document.getElementById('edit-sale-price').value) : null,
+      sku: document.getElementById('edit-sku').value.trim() || null,
+      is_featured: document.getElementById('edit-featured').checked,
+      image_url: finalMainUrl,
+      gallery_images: finalGallery,
+      description: document.getElementById('edit-desc').value.trim() || null,
+      seo_title: document.getElementById('edit-seo-title').value.trim() || null,
+      seo_description: document.getElementById('edit-seo-desc').value.trim() || null
+    };
+
+    const sb = await getClient();
+    const { error } = await sb.from('products').update(updates).eq('id', productId);
+    if (error) throw error;
+
+    showToast('Product successfully updated!');
+    setTimeout(() => {
+      window.location.href = 'products.html';
+    }, 1200);
+
+  } catch (err) {
+    showToast(err.message, 'error');
+    saveBtn.disabled = false;
+    saveBtn.textContent = 'Save Changes';
+  }
+};
+
+document.getElementById('mobile-toggle-btn').onclick = () => document.getElementById('admin-sidebar').classList.toggle('open');
+document.getElementById('logout-btn').onclick = logout;
+</script>
+</body>
+</html>

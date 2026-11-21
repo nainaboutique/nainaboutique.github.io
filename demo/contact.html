@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Naina Boutique</title>
+<meta name="description" content="Call, message or visit Naina Boutique on Kacheri, Calicut.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0B'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' font-family='Georgia' fill='%23fff'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("nav-js")</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true"></div>
+<div id="stitch"></div>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">Naina Boutique</a>
+<button class="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="index.html">Home</a></li><li><a href="collections.html">Collections</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><button id="tt" type="button" aria-label="Switch light or dark theme">Theme</button></li></ul>
+</div></header>
+<main>
+<div class="wrap pg"><h1><span class="ln"><span>Get in touch</span></span></h1><p>Send a message and it opens in WhatsApp, ready to send. You can also call or simply drop in.</p></div>
+<section style="padding-top:2.5rem"><div class="wrap cg">
+<div><dl><dt>Phone</dt><dd><a href="tel:+919895763373">9895763373</a></dd><dt>Address</dt><dd>Kacheri, Calicut, Kerala 673317</dd><dt>Hours</dt><dd>Call to confirm today’s opening and closing times</dd></dl><p style="margin-top:2rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Naina+Boutique+Kacheri+Calicut+Kerala+673317" target="_blank" rel="noopener">Get directions</a></p></div>
+<form id="f"><label>Your name<input id="nm" required autocomplete="name"></label><label>What are you looking for?<textarea id="ms" rows="5" required></textarea></label><div><button class="btn pri" type="submit">Send on WhatsApp</button></div></form>
+</div></section>
+</main>
+<footer><div class="wrap fg">
+<div><p class="brand">Naina Boutique</p><p>Ladies &amp; kids readymades<br>Kacheri, Calicut<br>Kerala 673317</p></div>
+<div><p class="h">Pages</p><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div><p class="h">Visit</p><a href="tel:+919895763373">9895763373</a><a href="https://wa.me/919895763373" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Naina+Boutique+Kacheri+Calicut+Kerala+673317" target="_blank" rel="noopener">Directions</a><p>Call to confirm today’s opening and closing times</p></div>
+</div></footer>
+<script>
+(function(){var b=document.querySelector(".mb"),m=document.getElementById("menu");if(!b||!m)return;
+function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
+b.addEventListener("click",function(e){e.stopPropagation();set(!m.classList.contains("open"))});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("click",function(e){if(!m.contains(e.target))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+})();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
