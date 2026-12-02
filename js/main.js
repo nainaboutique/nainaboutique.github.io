@@ -13,20 +13,26 @@ const d = document.documentElement,
 
 d.classList.add("js");
 
-/* ---- Theme (preserved) ---- */
-try {
-  const s = localStorage.getItem("nb-theme");
-  if (s) d.dataset.theme = s;
-} catch (e) {}
-
+/* ---- Theme: dark on a new visit, remembered while navigating this tab ---- */
 const tt = $("#tt");
+const setTheme = theme => {
+  d.dataset.theme = theme;
+  if (tt) {
+    tt.setAttribute("aria-label", `Switch to ${theme === "dark" ? "light" : "dark"} theme`);
+    tt.setAttribute("aria-pressed", theme === "light");
+    tt.title = `Switch to ${theme === "dark" ? "light" : "dark"} theme`;
+  }
+};
+try {
+  const savedTheme = sessionStorage.getItem("nb-theme");
+  setTheme(savedTheme === "light" ? "light" : "dark");
+} catch (e) {
+  setTheme("dark");
+}
 if (tt) tt.onclick = () => {
-  const dark = d.dataset.theme
-    ? d.dataset.theme === "dark"
-    : matchMedia("(prefers-color-scheme:dark)").matches;
-  const next = dark ? "light" : "dark";
-  d.dataset.theme = next;
-  try { localStorage.setItem("nb-theme", next); } catch (e) {}
+  const next = d.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(next);
+  try { sessionStorage.setItem("nb-theme", next); } catch (e) {}
 };
 
 /* ---- Header scroll shadow + stitch + parallax ---- */
